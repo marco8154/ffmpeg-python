@@ -23,9 +23,18 @@ def probe(
     args += convert_kwargs_to_cmd_line_args(kwargs)
     args += [filename]
 
+    if input is not None:
+        stdin_stream = subprocess.PIPE
+    elif isinstance(filename, str) and filename in ('pipe:', 'pipe:0', '-'):
+        # ffprobe reads its input from stdin; leave the inherited one open.
+        stdin_stream = None
+    else:
+        # Don't let ffprobe attach to (or disturb) the caller's terminal.
+        stdin_stream = subprocess.DEVNULL
+
     p = subprocess.Popen(
         args,
-        stdin=None if input is None else subprocess.PIPE,
+        stdin=stdin_stream,
         stdout=subprocess.PIPE,
         stderr=subprocess.PIPE,
     )

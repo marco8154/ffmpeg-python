@@ -471,7 +471,7 @@ def test__run_async(mocker, pipe_stdin, pipe_stdout, pipe_stderr, cwd):
     )
     assert process is process__mock
 
-    expected_stdin = subprocess.PIPE if pipe_stdin else None
+    expected_stdin = subprocess.PIPE if pipe_stdin else subprocess.DEVNULL
     expected_stdout = subprocess.PIPE if pipe_stdout else None
     expected_stderr = subprocess.PIPE if pipe_stderr else None
     (args,), kwargs = popen__mock.call_args

@@ -215,6 +215,19 @@ def compile(stream_spec, cmd='ffmpeg', overwrite_output=False, explicit_maps=Fal
     )
 
 
+def _reads_stdin_from_args(args):
+    """Return True if the compiled args read an input from stdin.
+
+    An input of ``pipe:``, ``pipe:0`` or ``-`` after ``-i`` means the
+    caller feeds ffmpeg's stdin itself, so it must not be closed.
+    """
+    stdin_filenames = ('pipe:', 'pipe:0', '-')
+    return any(
+        args[i] == '-i' and args[i + 1] in stdin_filenames
+        for i in range(len(args) - 1)
+    )
+
+
 @output_operator()
 def run_async(
     stream_spec,
@@ -307,7 +320,14 @@ def run_async(
     .. _subprocess Popen: https://docs.python.org/3/library/subprocess.html#popen-objects
     """
     args = compile(stream_spec, cmd, overwrite_output=overwrite_output)
-    stdin_stream = subprocess.PIPE if pipe_stdin else None
+    if pipe_stdin:
+        stdin_stream = subprocess.PIPE
+    elif _reads_stdin_from_args(args):
+        # ffmpeg reads its input from stdin; leave the inherited one open.
+        stdin_stream = None
+    else:
+        # Don't let ffmpeg attach to (or disturb) the caller's terminal.
+        stdin_stream = subprocess.DEVNULL
     stdout_stream = subprocess.PIPE if pipe_stdout else None
     stderr_stream = subprocess.PIPE if pipe_stderr else None
     if quiet:
