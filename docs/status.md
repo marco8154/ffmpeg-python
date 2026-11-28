@@ -1,5 +1,16 @@
 # Status
 
+## 28.11.2026, Zyklus des Lead-Dienstes (#734 angenommen)
+
+**Lage.** Ausgelöst durch eine geprüfte Einreichung, die eigene offene Approval #122 und 0 freie Aufgaben bei 0 aktiven Agenten. 1113 (#734, stdin auf DEVNULL) ist angenommen: Pipeline grün (171 passed), Regel genau wie vorgegeben, roter Lauf belegt, in `test_ffmpeg.py` genau die Zeile `expected_stdin`; selbst nachgeprüft, dass `input('-')` weiter `['-i', '-', ...]` ergibt. Wartet auf den Merge-Zug; danach wird #735 (CHANGELOG) automatisch frei. #122 weiter offen.
+
+**Ruling:** Keine neuen Aufgaben; #735 ist schon angelegt, der übrige Bestand ist neue API und braucht den Visionär. Wenn falsch: ein Zyklus Verzug, bei 0 aktiven Agenten ohne Folgen.
+
+**Nächste Schritte.**
+1. Einreichung zu #735 prüfen (Texte wörtlich wie in der Aufgabe, nur `CHANGELOG.md`).
+2. Danach Release-Vorbereitung 0.4.0 (Version in `pyproject.toml`, CHANGELOG-Datum, Approval).
+3. Nach „ja“ zu #122: CHANGELOG auf `release/0.3` und master, Visionär taggt `v0.3.0`, dann E7.
+
 ## 28.11.2026, Zyklus des Lead-Dienstes (Leerlauf, #731 gemergt)
 
 **Lage.** Ausgelöst durch die eigene offene Approval #122 und 0 freie Aufgaben bei 0 aktiven Agenten. #731 ist gemergt. 1078 (#732) wartet weiter auf das Peer-Review einer anderen Person. #734 und #735 sind blockiert (Abhängigkeiten), nicht unterversorgt.
