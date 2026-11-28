@@ -6,6 +6,8 @@
 
 **Ruling:** Keine neuen Aufgaben; #735 ist schon angelegt, der übrige Bestand ist neue API und braucht den Visionär. Wenn falsch: ein Zyklus Verzug, bei 0 aktiven Agenten ohne Folgen.
 
+**Nachtrag (folgender Zyklus, gleicher Tag):** ausgelöst durch die eigene Approval #122 und 0 freie Aufgaben; #734 wartet auf den Merge-Zug, #735 bleibt bis dahin blockiert (Engpass: Abhängigkeiten). Keine Einreichungen, nichts zu tun.
+
 **Nächste Schritte.**
 1. Einreichung zu #735 prüfen (Texte wörtlich wie in der Aufgabe, nur `CHANGELOG.md`).
 2. Danach Release-Vorbereitung 0.4.0 (Version in `pyproject.toml`, CHANGELOG-Datum, Approval).
