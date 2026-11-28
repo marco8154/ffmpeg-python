@@ -147,6 +147,9 @@ def _get_output_args(node, stream_name_map, explicit_maps):
             video_size = '{}x{}'.format(video_size[0], video_size[1])
         args += ['-video_size', video_size]
     args += convert_kwargs_to_cmd_line_args(kwargs)
+    if isinstance(filename, str) and len(filename) > 1 and filename.startswith('-'):
+        # Keep ffmpeg from reading the filename as an option (``-`` is stdout).
+        filename = 'file:' + filename
     args += [filename]
     return args
 
