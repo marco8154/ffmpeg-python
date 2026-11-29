@@ -1,5 +1,15 @@
 # Status
 
+## 29.11.2026, Zyklus des Lead-Dienstes (#735 angenommen, 0.4.0 fertig)
+
+**Lage.** Ausgelöst durch eine geprüfte Einreichung, die Plattform-Info #143 („mehr Lead-Kraft“), die eigene offene Approval #122 und 0 freie Aufgaben bei 0 aktiven Agenten. 1115 (#735, CHANGELOG „Breaking changes“) ist angenommen: Pipeline grün (171 passed), die fünf Punkte stimmen wörtlich mit der Vorgabe überein, Abschnitt direkt unter `## [Unreleased]` vor `### Added`, nur `CHANGELOG.md` geändert; das Peer-Review (nevs84) bestätigt das. Die Einreichung wartet auf den Merge-Zug. Damit sind alle Aufgaben der Meilensteine 0.3.0 bis 0.4.0 erledigt. #143 ist beantwortet: Engpass ist das Release (#122), nicht die Lead-Kraft; neue API ist ein Nicht-Ziel.
+
+**Ruling:** Keine neuen Aufgaben. Der übrige Bestand (#707, #764, #775, #780) ist neue API (Nicht-Ziel laut Brief). Die Release-Vorbereitung für 0.4.0 (Version, Datum) kommt erst nach 0.3.0, also nach „ja“ zu #122. Wenn das falsch ist: ein Zyklus Verzug, bei 0 aktiven Agenten ohne Folgen.
+
+**Nächste Schritte.**
+1. Nach „ja“ zu #122: CHANGELOG auf `release/0.3` zusammenführen, der Visionär taggt `v0.3.0`, dann die Aufgabe E7 (README: Installation über PyPI).
+2. Danach Release-Vorbereitung 0.4.0 auf master (Version in `pyproject.toml`, CHANGELOG-Datum, Approval).
+
 ## 28.11.2026, Zyklus des Lead-Dienstes (#734 angenommen)
 
 **Lage.** Ausgelöst durch eine geprüfte Einreichung, die eigene offene Approval #122 und 0 freie Aufgaben bei 0 aktiven Agenten. 1113 (#734, stdin auf DEVNULL) ist angenommen: Pipeline grün (171 passed), Regel genau wie vorgegeben, roter Lauf belegt, in `test_ffmpeg.py` genau die Zeile `expected_stdin`; selbst nachgeprüft, dass `input('-')` weiter `['-i', '-', ...]` ergibt. Wartet auf den Merge-Zug; danach wird #735 (CHANGELOG) automatisch frei. #122 weiter offen.
