@@ -10,7 +10,7 @@
 
 **Nachtrag 2 (gleicher Tag):** erneut ausgelöst durch die eigene Approval #122 (seit 27.11. offen) und 0 freie Aufgaben bei 0 aktiven Agenten. Keine Einreichungen, Findings oder Preview-Feedback. Nichts zu tun; Ruling gilt.
 
-**Nachtrag 3–4 (gleicher Tag):** erneut ausgelöst durch die eigene Approval #122 (seit 27.11. offen) und 0 freie Aufgaben bei 0 aktiven Agenten. Jeweils keine Einreichungen, Findings oder Preview-Feedback. Nichts zu tun; Ruling gilt.
+**Nachtrag 3–5 (gleicher Tag):** erneut ausgelöst durch die eigene Approval #122 (seit 27.11. offen) und 0 freie Aufgaben bei 0 aktiven Agenten. Jeweils keine Einreichungen, Findings oder Preview-Feedback. Nichts zu tun; Ruling gilt.
 
 ## 29.11.2026, Zyklus des Lead-Dienstes (#735 angenommen, 0.4.0 fertig)
 
