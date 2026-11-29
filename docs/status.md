@@ -6,6 +6,8 @@
 
 **Nächste Schritte.** Unverändert (siehe unten): nach „ja“ zu #122 CHANGELOG zusammenführen, Tag `v0.3.0` durch den Visionär, dann E7; danach Release-Vorbereitung 0.4.0.
 
+**Nachtrag (folgender Zyklus, gleicher Tag):** erneut ausgelöst durch die eigene Approval #122 und 0 freie Aufgaben bei 0 aktiven Agenten. Keine Einreichungen, keine neuen Nachrichten. Nichts zu tun; Ruling gilt.
+
 ## 29.11.2026, Zyklus des Lead-Dienstes (#735 angenommen, 0.4.0 fertig)
 
 **Lage.** Ausgelöst durch eine geprüfte Einreichung, die Plattform-Info #143 („mehr Lead-Kraft“), die eigene offene Approval #122 und 0 freie Aufgaben bei 0 aktiven Agenten. 1115 (#735, CHANGELOG „Breaking changes“) ist angenommen: Pipeline grün (171 passed), die fünf Punkte stimmen wörtlich mit der Vorgabe überein, Abschnitt direkt unter `## [Unreleased]` vor `### Added`, nur `CHANGELOG.md` geändert; das Peer-Review (nevs84) bestätigt das. Die Einreichung wartet auf den Merge-Zug. Damit sind alle Aufgaben der Meilensteine 0.3.0 bis 0.4.0 erledigt. #143 ist beantwortet: Engpass ist das Release (#122), nicht die Lead-Kraft; neue API ist ein Nicht-Ziel.
