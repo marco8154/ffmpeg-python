@@ -5,6 +5,34 @@ The format follows Keep a Changelog, and the project uses Semantic Versioning.
 
 ## [Unreleased]
 
+### Breaking changes
+
+- Positional filter arguments are escaped once, like keyword arguments
+  ([#745](https://github.com/kkroening/ffmpeg-python/issues/745),
+  [#416](https://github.com/kkroening/ffmpeg-python/issues/416)).
+  `filter('subtitles', 'C:/x.srt')` now gives `subtitles=C\\:/x.srt` instead of six
+  backslashes. Remove any workaround that doubled the escaping.
+- Every `ffmpeg.input()` call is its own input
+  ([#756](https://github.com/kkroening/ffmpeg-python/issues/756),
+  [#880](https://github.com/kkroening/ffmpeg-python/issues/880)). Two calls with the
+  same arguments give two `-i`; reuse the same stream to read a file once. Streams of
+  separate `input()` calls no longer compare equal.
+- Output filenames that start with `-` (except `-` itself) get the prefix `file:`, so
+  ffmpeg does not read them as an option
+  ([#406](https://github.com/kkroening/ffmpeg-python/issues/406)).
+- An empty string as an option value adds the option without a value, like `None`:
+  `input('in.mp4', noautorotate='')` gives `-noautorotate`
+  ([#461](https://github.com/kkroening/ffmpeg-python/issues/461); prompted by
+  [PR #844](https://github.com/kkroening/ffmpeg-python/pull/844) by @AmirhBrt).
+- `run()`, `run_async()` and `probe()` connect the stdin of ffmpeg and ffprobe to
+  `subprocess.DEVNULL` unless you pipe input or an input reads from stdin (`pipe:`,
+  `pipe:0`, `-`). This keeps ffmpeg away from your terminal and fixes the invalid
+  handle error in frozen Windows apps
+  ([#108](https://github.com/kkroening/ffmpeg-python/issues/108),
+  [#116](https://github.com/kkroening/ffmpeg-python/issues/116),
+  [#782](https://github.com/kkroening/ffmpeg-python/issues/782); prompted by
+  [PR #783](https://github.com/kkroening/ffmpeg-python/pull/783) by @charlienewey).
+
 ### Added
 - `get_args()` and `compile()` accept `explicit_maps=True` to write a `-map` before every output; patch by Artem Eltyshev.
 - `run_async()` accepts `popen_args`, a dict of extra keyword arguments for `subprocess.Popen`; patch by Michael Litvin.
