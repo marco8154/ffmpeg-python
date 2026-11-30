@@ -5,6 +5,10 @@ The format follows Keep a Changelog, and the project uses Semantic Versioning.
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-11-30
+
+First release of the continuation ffmpeg-python-ng. It keeps the `import ffmpeg` API of the original `ffmpeg-python` 0.2.0 and works on Python 3.10 and newer. See [CREDITS.md](CREDITS.md) for the authors of the original ffmpeg-python.
+
 ### Added
 - `get_args()` and `compile()` accept `explicit_maps=True` to write a `-map` before every output; patch by Artem Eltyshev.
 - `run_async()` accepts `popen_args`, a dict of extra keyword arguments for `subprocess.Popen`; patch by Michael Litvin.
@@ -18,20 +22,6 @@ The format follows Keep a Changelog, and the project uses Semantic Versioning.
 ### Changed
 - `output(..., filename=None)` raises `TypeError` when the graph is built instead of failing later in `run()`.
 - `get_args()` and `compile()` on a graph without an output raise `TypeError` with the message `has no output`; before, the error came from `reduce()` or was a `KeyError`.
-
-### Fixed
-- A stream selector with index 0 (for example `stream[0]`) is no longer dropped; patch by Artem Eltyshev.
-- `get_args()` works on FIPS systems (`md5` is called with `usedforsecurity=False`); patch by Zachary Berry.
-- `ffmpeg/_view.py` imports the package relatively, so a vendored copy under another name works; patch by Shimpei Yamaguchi.
-- `get_args()` handles large graphs: visited nodes are kept in sets, and long filter chains (2000 filters) no longer raise `RecursionError`.
-- `repr()` of a node no longer raises `TypeError`.
-- `run_async()` and `run()` with `quiet=True` keep requested pipes (`pipe_stdout`, `pipe_stderr`, `capture_stdout`, `capture_stderr`); reported by ArchieMeng (original PR #538).
-
-## [0.3.0] - unreleased
-
-First release of the continuation ffmpeg-python-ng. It keeps the `import ffmpeg` API of the original `ffmpeg-python` 0.2.0 and works on Python 3.10 and newer. See [CREDITS.md](CREDITS.md) for the authors of the original ffmpeg-python.
-
-### Changed
 - Package name on PyPI is `ffmpeg-python-ng`; `import ffmpeg` and the public API stay unchanged.
 - Requires Python 3.10 or newer; every released Python version from 3.10 on is supported (tested 3.10 to 3.15).
 - Build uses `pyproject.toml` (setuptools); `setup.py`, `setup.cfg`, `tox.ini`, `MANIFEST` and `requirements.txt` are gone.
@@ -41,6 +31,12 @@ First release of the continuation ffmpeg-python-ng. It keeps the `import ffmpeg`
 - Python 2 compatibility code (`__future__` imports, `builtins` imports, version branches).
 
 ### Fixed
+- A stream selector with index 0 (for example `stream[0]`) is no longer dropped; patch by Artem Eltyshev.
+- `get_args()` works on FIPS systems (`md5` is called with `usedforsecurity=False`); patch by Zachary Berry.
+- `ffmpeg/_view.py` imports the package relatively, so a vendored copy under another name works; patch by Shimpei Yamaguchi.
+- `get_args()` handles large graphs: visited nodes are kept in sets, and long filter chains (2000 filters) no longer raise `RecursionError`.
+- `repr()` of a node no longer raises `TypeError`.
+- `run_async()` and `run()` with `quiet=True` keep requested pipes (`pipe_stdout`, `pipe_stderr`, `capture_stdout`, `capture_stderr`); reported by ArchieMeng (original PR #538).
 - Tests no longer depend on the ffmpeg version (`test_pipe`, `test__probe`).
 
 ### Security
@@ -50,6 +46,6 @@ First release of the continuation ffmpeg-python-ng. It keeps the `import ffmpeg`
 
 Last release of the original ffmpeg-python by Karl Kroening; see its repository.
 
-[Unreleased]: https://github.com/marco8154/ffmpeg-python
-[0.3.0]: https://github.com/marco8154/ffmpeg-python
+[Unreleased]: https://github.com/marco8154/ffmpeg-python/compare/v0.3.0...HEAD
+[0.3.0]: https://github.com/marco8154/ffmpeg-python/releases/tag/v0.3.0
 [0.2.0]: https://github.com/kkroening/ffmpeg-python/releases/tag/0.2.0
