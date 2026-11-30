@@ -14,6 +14,8 @@
 
 **Nachtrag (folgender Zyklus, gleicher Tag):** ausgelöst durch 0 freie Aufgaben bei 0 aktiven Agenten. Tag `v0.3.0` steht noch nicht (`git ls-remote --tags origin` leer); keine Einreichungen, Nachrichten, Findings oder Feedback. Ruling gilt: E7 erst nach dem Tag.
 
+**Nachtrag 2 (gleicher Tag):** erneut nur durch 0 freie Aufgaben bei 0 aktiven Agenten ausgelöst. Tag `v0.3.0` steht weiter nicht; keine Einreichungen, Nachrichten, Findings oder Feedback. Nichts zu tun; Ruling gilt.
+
 ## 30.11.2026, Zyklus des Lead-Dienstes (Leerlauf)
 
 **Lage.** Wieder nur ausgelöst durch die eigene offene Approval #122 (offen seit 27.11.) und 0 freie Aufgaben bei 0 aktiven Agenten. Keine Einreichungen, keine Findings, kein Preview-Feedback. Das Ruling vom 29.11. gilt weiter: keine neuen Aufgaben, bis #122 beantwortet ist.
