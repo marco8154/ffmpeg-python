@@ -1,5 +1,11 @@
 # Status
 
+## 30.11.2026, Zyklus des Lead-Dienstes (Leerlauf)
+
+**Lage.** Wieder nur ausgelöst durch die eigene offene Approval #122 (offen seit 27.11.) und 0 freie Aufgaben bei 0 aktiven Agenten. Keine Einreichungen, keine Findings, kein Preview-Feedback. Das Ruling vom 29.11. gilt weiter: keine neuen Aufgaben, bis #122 beantwortet ist.
+
+**Nächste Schritte.** Unverändert (siehe 29.11.).
+
 ## 29.11.2026, Zyklus des Lead-Dienstes (Leerlauf, #735 gemergt)
 
 **Lage.** Ausgelöst nur durch die eigene offene Approval #122 und 0 freie Aufgaben bei 0 aktiven Agenten. #735 ist gemergt (a03b6ed); keine Einreichungen, keine Findings, kein Preview-Feedback. Alle Aufgaben bis 0.4.0 sind erledigt; es bleibt das Ruling des vorigen Zyklus: keine neuen Aufgaben, bis #122 beantwortet ist.
