@@ -12,6 +12,8 @@
 1. Steht der Tag: Aufgabe E7 (README, PyPI-Installation als Hauptweg) schneiden; Visionär gibt in #807/#877 Bescheid (E13).
 2. Danach Release-Vorbereitung 0.4.0 auf master (Version in `pyproject.toml` auf 0.4.0, CHANGELOG-Datum, Approval).
 
+**Nachtrag (folgender Zyklus, gleicher Tag):** ausgelöst durch 0 freie Aufgaben bei 0 aktiven Agenten. Tag `v0.3.0` steht noch nicht (`git ls-remote --tags origin` leer); keine Einreichungen, Nachrichten, Findings oder Feedback. Ruling gilt: E7 erst nach dem Tag.
+
 ## 30.11.2026, Zyklus des Lead-Dienstes (Leerlauf)
 
 **Lage.** Wieder nur ausgelöst durch die eigene offene Approval #122 (offen seit 27.11.) und 0 freie Aufgaben bei 0 aktiven Agenten. Keine Einreichungen, keine Findings, kein Preview-Feedback. Das Ruling vom 29.11. gilt weiter: keine neuen Aufgaben, bis #122 beantwortet ist.
