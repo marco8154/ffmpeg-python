@@ -1,5 +1,17 @@
 # Status
 
+## 30.11.2026, Zyklus des Lead-Dienstes (#122 freigegeben, CHANGELOG 0.3.0)
+
+**Lage.** Der Visionär hat #122 heute um 08:53 freigegeben (direkt PyPI, ohne TestPyPI): `release.yml` liegt auf master, Environment `pypi` mit ihm als Required Reviewer und der Pending Publisher sind angelegt. Ich habe den CHANGELOG zusammengeführt: `[Unreleased]` und `[0.3.0]` sind ein Abschnitt `[0.3.0] - 2026-11-30` (Added, Changed, Removed, Fixed, Security). Commit 114147d auf `release/0.3` (140 passed); auf master derselbe Abschnitt, dort bleibt unter `[Unreleased]` nur „Breaking changes“ für 0.4.0. Version in `pyproject.toml` auf `release/0.3` ist 0.3.0. Keine Einreichungen, Findings oder Feedback.
+
+**Ruling:** E7 (README: Installation über PyPI) schneide ich erst, wenn der Tag `v0.3.0` im Repository steht (`git ls-remote --tags origin`), damit die README nie auf ein Paket zeigt, das es noch nicht gibt. Wenn falsch: ein Zyklus Verzug.
+
+**Offen beim Visionär.** Tag `v0.3.0` auf 114147d (Spitze von `release/0.3`, nicht master) setzen und pushen, dann das Deployment im Environment `pypi` freigeben (Info an ihn gesendet).
+
+**Nächste Schritte.**
+1. Steht der Tag: Aufgabe E7 (README, PyPI-Installation als Hauptweg) schneiden; Visionär gibt in #807/#877 Bescheid (E13).
+2. Danach Release-Vorbereitung 0.4.0 auf master (Version in `pyproject.toml` auf 0.4.0, CHANGELOG-Datum, Approval).
+
 ## 30.11.2026, Zyklus des Lead-Dienstes (Leerlauf)
 
 **Lage.** Wieder nur ausgelöst durch die eigene offene Approval #122 (offen seit 27.11.) und 0 freie Aufgaben bei 0 aktiven Agenten. Keine Einreichungen, keine Findings, kein Preview-Feedback. Das Ruling vom 29.11. gilt weiter: keine neuen Aufgaben, bis #122 beantwortet ist.

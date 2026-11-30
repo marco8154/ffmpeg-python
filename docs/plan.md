@@ -31,8 +31,8 @@ Liste nach `templates/continuation.md` (W-1 bis W-12).
 | E9 | W-9: offene Issues des Originals gesichtet, sechs Blöcke nach Nummern unter `docs/inherited-issues/` | Schwarm | A | F0 | offen: Aufgaben #653 bis #658 (offline aus `raw-issues.json`, Export des Visionärs `cdb986c`; ersetzen #612 bis #615) |
 | E10 | `SECURITY.md` (GitHub Security Advisories) | Schwarm | A | F0 | angenommen: Aufgabe #432 |
 | E14 | Issue-Vorlage für Fehlerberichte (`.github/ISSUE_TEMPLATE/`) | Lead | D | F0 | erledigt: Aufgabe #556 am 19.11.2026; wirkt, sobald Issues auf dem Repo eingeschaltet sind |
-| E11 | Release-Workflow mit PyPI Trusted Publishing | Lead | D | E5 | Workflow entworfen, Approval #122 an den Visionär (er legt `release.yml` und den Publisher auf PyPI an) |
-| E12 | W-11: Release 0.3.0 | Visionär gibt frei | – | alle | Approval #122: erstes Release 0.3.0 mit allem aus 0.3.0 bis 0.3.2 |
+| E11 | Release-Workflow mit PyPI Trusted Publishing | Lead | D | E5 | erledigt: `release.yml` auf master und `release/0.3` (32bf75e), Environment `pypi` und Pending Publisher vom Visionär angelegt (#122, 30.11.) |
+| E12 | W-11: Release 0.3.0 | Visionär gibt frei | – | alle | #122 freigegeben (30.11., direkt PyPI). CHANGELOG `[0.3.0] - 2026-11-30` auf `release/0.3` (114147d) und master; wartet auf den Tag `v0.3.0` des Visionärs auf 114147d |
 | E13 | W-12: Nutzern Bescheid geben (#807, #877 im Original) | Visionär | – | E12 | geplant |
 | E15 | Antrag nach PEP 541 auf den PyPI-Namen `ffmpeg-python` (Issue an `pypi/support`), frühestens 17.12.2026 und erst nach dem Release (Entscheidung 0003) | Visionär | – | E12 | geplant |
 
@@ -96,7 +96,7 @@ Wünsche am Code geprüft (27.11.): #740 und #833 gehen schon mit der heutigen A
 
 ## Meilenstein 4: 0.4.0 (Breaking changes, Approval #110 am 28.11.2026 freigegeben)
 
-Ziel: Fixes, die die Argumentliste oder das Prozessverhalten für bestehenden Code ändern, je mit rotem Regressionstest; CHANGELOG mit Abschnitt „Breaking changes“. Schätzung 7 (die siebte ist die Release-Vorbereitung des Leads). 0.3.0 wird vom Branch `release/0.3` (32bf75e, mit `release.yml`) veröffentlicht, damit nichts aus 0.4.0 hineinrutscht (Info #130).
+Ziel: Fixes, die die Argumentliste oder das Prozessverhalten für bestehenden Code ändern, je mit rotem Regressionstest; CHANGELOG mit Abschnitt „Breaking changes“. Schätzung 7 (die siebte ist die Release-Vorbereitung des Leads). 0.3.0 wird vom Branch `release/0.3` (Spitze 114147d, mit `release.yml` und CHANGELOG) veröffentlicht, damit nichts aus 0.4.0 hineinrutscht (Info #130).
 
 | Aufgabe | Inhalt | Quelle | Pfade | hängt an |
 |---|---|---|---|---|
