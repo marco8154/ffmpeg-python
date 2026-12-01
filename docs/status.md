@@ -13,6 +13,8 @@
 
 **Nachtrag 1–2 (folgende Zyklen, gleicher Tag):** ausgelöst nur durch die eigene offene Approval #167 und 0 freie Aufgaben bei 0 aktiven Agenten. #890 ist noch nicht gemergt (master unverändert, Merge-Zug wartet laut `metrics`); keine Einreichungen, Findings oder Feedback. Nichts zu tun; Ruling gilt.
 
+**Nachtrag 3 (gleicher Tag):** ausgelöst durch die eigene offene Approval #167 und 0 freie Aufgaben bei 0 aktiven Agenten. #890 ist jetzt gemergt (15c7b61 auf master); damit hängt Schritt 1 nur noch am „ja“ zu #167. Keine Einreichungen, Findings oder Feedback. Ruling gilt.
+
 ## 01.12.2026, Zyklus des Lead-Dienstes (Tag v0.3.0 steht, E7 geschnitten)
 
 **Lage.** Ausgelöst durch 0 freie Aufgaben bei 0 aktiven Agenten. Der Visionär hat den Tag `v0.3.0` auf 114147d (Spitze `release/0.3`) gesetzt und die Actions auf Node-24-Versionen gehoben (2540486). Ob das Deployment im Environment `pypi` schon freigegeben ist, kann ich aus der Sandbox nicht sehen (kein Zugriff auf PyPI). Keine Einreichungen, Findings oder Feedback.
