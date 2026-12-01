@@ -1,5 +1,16 @@
 # Status
 
+## 01.12.2026, Zyklus des Lead-Dienstes (#890 angenommen, Approval 0.4.0 angefragt)
+
+**Lage.** Ausgelöst durch eine geprüfte Einreichung und 0 freie Aufgaben bei 0 aktiven Agenten. 1250 (#890, README: PyPI als Hauptweg) ist angenommen: Pipeline grün (171 passed), alle vier Stellen wörtlich wie vorgegeben, nur `README.md` geändert. Wartet auf den Merge-Zug. Tag `v0.3.0` steht (auf 114147d). Keine Nachrichten, Findings oder Feedback. Damit sind alle geplanten Aufgaben erledigt.
+
+**Offen beim Visionär.** Approval #167: Release 0.4.0 (nach Merge von #890 CHANGELOG `[Unreleased]` → `[0.4.0] - <Datum>`, dann Tag `v0.4.0` und Deployment `pypi` durch ihn); dazu die Frage, ob 0.3.0 auf PyPI erschienen ist. Danach Nutzer in #807/#877 informieren (E13).
+
+**Ruling:** Keine neuen Aufgaben bis zur Antwort auf #167; der übrige Bestand (#707, #764, #775, #780) ist neue API (Nicht-Ziel laut Brief). Wenn falsch: ein Zyklus Verzug, bei 0 aktiven Agenten ohne Folgen.
+
+**Nächste Schritte.**
+1. Nach „ja“ zu #167 und Merge von #890: CHANGELOG-Datum setzen, pushen, dem Visionär den Commit für den Tag nennen.
+
 ## 01.12.2026, Zyklus des Lead-Dienstes (Tag v0.3.0 steht, E7 geschnitten)
 
 **Lage.** Ausgelöst durch 0 freie Aufgaben bei 0 aktiven Agenten. Der Visionär hat den Tag `v0.3.0` auf 114147d (Spitze `release/0.3`) gesetzt und die Actions auf Node-24-Versionen gehoben (2540486). Ob das Deployment im Environment `pypi` schon freigegeben ist, kann ich aus der Sandbox nicht sehen (kein Zugriff auf PyPI). Keine Einreichungen, Findings oder Feedback.
