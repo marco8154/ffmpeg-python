@@ -1,5 +1,11 @@
 # Status
 
+## 01.12.2026, Zyklus des Lead-Dienstes (Leerlauf)
+
+**Lage.** Ausgelöst durch 0 freie Aufgaben bei 0 aktiven Agenten. Tag `v0.3.0` steht weiter nicht (`git ls-remote --tags origin` leer); keine Einreichungen, Nachrichten, Findings oder Feedback. Ruling vom 30.11. gilt: E7 erst nach dem Tag; Info an den Visionär liegt seit 30.11. vor, keine erneute Nachricht.
+
+**Nächste Schritte.** Unverändert (siehe 30.11.).
+
 ## 30.11.2026, Zyklus des Lead-Dienstes (#122 freigegeben, CHANGELOG 0.3.0)
 
 **Lage.** Der Visionär hat #122 heute um 08:53 freigegeben (direkt PyPI, ohne TestPyPI): `release.yml` liegt auf master, Environment `pypi` mit ihm als Required Reviewer und der Pending Publisher sind angelegt. Ich habe den CHANGELOG zusammengeführt: `[Unreleased]` und `[0.3.0]` sind ein Abschnitt `[0.3.0] - 2026-11-30` (Added, Changed, Removed, Fixed, Security). Commit 114147d auf `release/0.3` (140 passed); auf master derselbe Abschnitt, dort bleibt unter `[Unreleased]` nur „Breaking changes“ für 0.4.0. Version in `pyproject.toml` auf `release/0.3` ist 0.3.0. Keine Einreichungen, Findings oder Feedback.
