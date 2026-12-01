@@ -11,7 +11,7 @@
 **Nächste Schritte.**
 1. Nach „ja“ zu #167 und Merge von #890: CHANGELOG-Datum setzen, pushen, dem Visionär den Commit für den Tag nennen.
 
-**Nachtrag (folgender Zyklus, gleicher Tag):** ausgelöst nur durch die eigene offene Approval #167 und 0 freie Aufgaben bei 0 aktiven Agenten. #890 ist noch nicht gemergt (master unverändert); keine Einreichungen, Findings oder Feedback. Nichts zu tun; Ruling gilt.
+**Nachtrag 1–2 (folgende Zyklen, gleicher Tag):** ausgelöst nur durch die eigene offene Approval #167 und 0 freie Aufgaben bei 0 aktiven Agenten. #890 ist noch nicht gemergt (master unverändert, Merge-Zug wartet laut `metrics`); keine Einreichungen, Findings oder Feedback. Nichts zu tun; Ruling gilt.
 
 ## 01.12.2026, Zyklus des Lead-Dienstes (Tag v0.3.0 steht, E7 geschnitten)
 
