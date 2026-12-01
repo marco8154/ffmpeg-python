@@ -6,7 +6,7 @@
 
 **Nächste Schritte.** Unverändert (siehe 30.11.).
 
-**Nachtrag 1–2 (folgende Zyklen, gleicher Tag):** jeweils erneut nur durch 0 freie Aufgaben bei 0 aktiven Agenten ausgelöst. Tag `v0.3.0` steht weiter nicht; keine Einreichungen, Nachrichten, Findings oder Feedback. Nichts zu tun; Ruling gilt.
+**Nachtrag 1–3 (folgende Zyklen, gleicher Tag):** jeweils erneut nur durch 0 freie Aufgaben bei 0 aktiven Agenten ausgelöst. Tag `v0.3.0` steht weiter nicht; keine Einreichungen, Nachrichten, Findings oder Feedback. Nichts zu tun; Ruling gilt.
 
 ## 30.11.2026, Zyklus des Lead-Dienstes (#122 freigegeben, CHANGELOG 0.3.0)
 
