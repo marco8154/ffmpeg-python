@@ -26,13 +26,13 @@ Liste nach `templates/continuation.md` (W-1 bis W-12).
 | E4 | W-8: `mkstemp` statt `mktemp` in `ffmpeg/_view.py`, mit Test; übernommener Patch von Sarthak Munshi (grantnegri `c1ef452`) | Schwarm | B | F0 | gemergt: Aufgabe #429 (`a2c0177`) |
 | E5 | W-5: Build über `pyproject.toml` mit setuptools, Name `ffmpeg-python-ng`, Version 0.3.0, keine Abhängigkeiten, `requires-python = ">=3.10"` ohne Obergrenze, Klassifizierer 3.10 bis 3.15; `setup.py`, `setup.cfg`, `tox.ini`, `MANIFEST`, `requirements.txt` entfallen; `future` aus der Umgebung | Lead | D | E1, E2 | erledigt: Aufgabe #604 am 23.11.2026; Build ungeprüft, bis die CI läuft (Sandbox ohne setuptools) |
 | E6 | W-10: `CREDITS.md` mit den Autoren aus der Git-Historie | Schwarm | A | F0 | angenommen: Aufgabe #430 |
-| E7 | W-11, W-4: README erledigt vom Lead am 17.11.2026 (Hinweis auf das Original, Umstiegshinweis, Installation von GitHub, Badges und Links auf die Fortführung). Offen: `CHANGELOG.md` und in der README die PyPI-Installation als Hauptweg, sobald 0.3.0 veröffentlicht ist | Schwarm | A | E5 | README erledigt; `CHANGELOG.md` angenommen (Aufgabe #605, #783); PyPI-Installation in der README nach dem Release |
+| E7 | W-11, W-4: README erledigt vom Lead am 17.11.2026 (Hinweis auf das Original, Umstiegshinweis, Installation von GitHub, Badges und Links auf die Fortführung). Offen: `CHANGELOG.md` und in der README die PyPI-Installation als Hauptweg, sobald 0.3.0 veröffentlicht ist | Schwarm | A | E5 | README erledigt; `CHANGELOG.md` angenommen (Aufgabe #605, #783); PyPI-Installation in der README: Aufgabe #890 (01.12.2026, nach dem Tag `v0.3.0`) |
 | E8 | W-9: `docs/inherited-pull-requests.md`, offene Pull Requests des Originals gesichtet: übernehmen, verlinkt lassen, schließen | Schwarm | A | F0 | offen: Aufgabe #652 (offline aus `docs/inherited-issues/raw-pulls.json`, ersetzt #431) |
 | E9 | W-9: offene Issues des Originals gesichtet, sechs Blöcke nach Nummern unter `docs/inherited-issues/` | Schwarm | A | F0 | offen: Aufgaben #653 bis #658 (offline aus `raw-issues.json`, Export des Visionärs `cdb986c`; ersetzen #612 bis #615) |
 | E10 | `SECURITY.md` (GitHub Security Advisories) | Schwarm | A | F0 | angenommen: Aufgabe #432 |
 | E14 | Issue-Vorlage für Fehlerberichte (`.github/ISSUE_TEMPLATE/`) | Lead | D | F0 | erledigt: Aufgabe #556 am 19.11.2026; wirkt, sobald Issues auf dem Repo eingeschaltet sind |
 | E11 | Release-Workflow mit PyPI Trusted Publishing | Lead | D | E5 | erledigt: `release.yml` auf master und `release/0.3` (32bf75e), Environment `pypi` und Pending Publisher vom Visionär angelegt (#122, 30.11.) |
-| E12 | W-11: Release 0.3.0 | Visionär gibt frei | – | alle | #122 freigegeben (30.11., direkt PyPI). CHANGELOG `[0.3.0] - 2026-11-30` auf `release/0.3` (114147d) und master; wartet auf den Tag `v0.3.0` des Visionärs auf 114147d |
+| E12 | W-11: Release 0.3.0 | Visionär gibt frei | – | alle | #122 freigegeben (30.11., direkt PyPI). CHANGELOG `[0.3.0] - 2026-11-30` auf `release/0.3` (114147d) und master; Tag `v0.3.0` auf 114147d steht (01.12.2026); PyPI-Upload hängt an der Freigabe des Deployments im Environment `pypi` durch den Visionär |
 | E13 | W-12: Nutzern Bescheid geben (#807, #877 im Original) | Visionär | – | E12 | geplant |
 | E15 | Antrag nach PEP 541 auf den PyPI-Namen `ffmpeg-python` (Issue an `pypi/support`), frühestens 17.12.2026 und erst nach dem Release (Entscheidung 0003) | Visionär | – | E12 | geplant |
 
@@ -106,6 +106,8 @@ Ziel: Fixes, die die Argumentliste oder das Prozessverhalten für bestehenden Co
 | #733 | `''` als Optionswert wie `None` | Issue #461, PR #844 | `ffmpeg/_utils.py`, `ffmpeg/tests/test_empty_flag_value.py` | – |
 | #734 (angenommen, 1113) | stdin auf DEVNULL statt geerbt (außer `pipe_stdin` oder Eingang `pipe:`/`pipe:0`/`-`); `test__run_async` `expected_stdin` angepasst | Issues #108, #116, #782, PR #783 | `ffmpeg/_run.py`, `ffmpeg/_probe.py`, `ffmpeg/tests/test_ffmpeg.py`, `ffmpeg/tests/test_stdin_devnull.py` | #731, #732 |
 | #735 (angenommen, 1115) | CHANGELOG „Breaking changes“ (Texte wörtlich in der Aufgabe) | – | `CHANGELOG.md` | #730–#734 |
+
+Release-Vorbereitung (Lead, 01.12.): Version auf master in `pyproject.toml` und `doc/src/conf.py` auf 0.4.0. Offen: CHANGELOG-Datum und Approval für das Release 0.4.0.
 
 Prototyp am 28.11. geprüft: Fix für #745 plus Zähler im `InputNode` lassen alle Tests außer `test_fluent_equality` (Zeile 43) grün; die Erwartungswerte in #730/#731 stammen aus diesem Lauf.
 

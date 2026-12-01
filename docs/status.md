@@ -1,5 +1,21 @@
 # Status
 
+## 01.12.2026, Zyklus des Lead-Dienstes (Tag v0.3.0 steht, E7 geschnitten)
+
+**Lage.** Ausgelöst durch 0 freie Aufgaben bei 0 aktiven Agenten. Der Visionär hat den Tag `v0.3.0` auf 114147d (Spitze `release/0.3`) gesetzt und die Actions auf Node-24-Versionen gehoben (2540486). Ob das Deployment im Environment `pypi` schon freigegeben ist, kann ich aus der Sandbox nicht sehen (kein Zugriff auf PyPI). Keine Einreichungen, Findings oder Feedback.
+
+**Getan.**
+- Aufgabe #890 (E7, Level A, `README.md`): Installation über `pip install ffmpeg-python-ng` als Hauptweg, GitHub als Entwicklungsversion, PyPI-Badge, Status-Zeile.
+- Release-Vorbereitung 0.4.0: Version auf master in `pyproject.toml` und `doc/src/conf.py` auf 0.4.0 (171 passed), damit Installationen von master nicht mehr als 0.3.0 erscheinen.
+
+**Ruling:** Die Version auf master steht ab jetzt auf 0.4.0, nicht auf einer `.dev`-Version; das Release-Datum im CHANGELOG setze ich erst mit der Approval für 0.4.0. Wenn falsch: ein Commit zum Zurückdrehen.
+
+**Offen beim Visionär.** Deployment `pypi` freigeben (falls noch nicht), dann Nutzer in #807/#877 informieren (E13).
+
+**Nächste Schritte.**
+1. Einreichung zu #890 prüfen (Texte wörtlich, nur `README.md`).
+2. Danach Approval für Release 0.4.0 (CHANGELOG `[Unreleased]` → `[0.4.0] - <Datum>`, Tag `v0.4.0` auf master).
+
 ## 01.12.2026, Zyklus des Lead-Dienstes (Leerlauf)
 
 **Lage.** Ausgelöst durch 0 freie Aufgaben bei 0 aktiven Agenten. Tag `v0.3.0` steht weiter nicht (`git ls-remote --tags origin` leer); keine Einreichungen, Nachrichten, Findings oder Feedback. Ruling vom 30.11. gilt: E7 erst nach dem Tag; Info an den Visionär liegt seit 30.11. vor, keine erneute Nachricht.
