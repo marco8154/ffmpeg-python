@@ -2,10 +2,12 @@
 
 **Continuation of [ffmpeg-python](https://github.com/kkroening/ffmpeg-python) by Karl Kroening.** The original has had no release since 0.2.0 in 2019. This fork keeps its API and its `import ffmpeg`, runs on every Python release from 3.10 on and no longer depends on `future`.
 
-[![CI][ci-badge]][ci]
+[![CI][ci-badge]][ci] [![PyPI][pypi-badge]][pypi]
 
 [ci-badge]: https://github.com/marco8154/ffmpeg-python/actions/workflows/ci.yml/badge.svg
 [ci]: https://github.com/marco8154/ffmpeg-python/actions/workflows/ci.yml
+[pypi-badge]: https://img.shields.io/pypi/v/ffmpeg-python-ng.svg
+[pypi]: https://pypi.org/project/ffmpeg-python-ng/
 
 <img src="https://raw.githubusercontent.com/marco8154/ffmpeg-python/master/doc/formula.png" alt="ffmpeg-python logo" width="60%" />
 
@@ -17,7 +19,7 @@
 - **Fixes with tests.** Pending fixes from the original's pull requests are carried over with tests, and their authors stay credited.
 - **Same licence.** Apache-2.0, like the original. The full Git history and all authors are kept ([CREDITS.md](CREDITS.md)).
 
-**Status:** in development. The first release, 0.3.0, will be published on PyPI as `ffmpeg-python-ng`. Until then, install from GitHub (see [Installation](#installation)).
+**Status:** maintained. Releases are published on PyPI as [`ffmpeg-python-ng`](https://pypi.org/project/ffmpeg-python-ng/); the first one is 0.3.0. Changes are listed in [CHANGELOG.md](CHANGELOG.md).
 
 If the original project becomes active again, fixes from here will be offered back as pull requests. See [kkroening/ffmpeg-python#807](https://github.com/kkroening/ffmpeg-python/issues/807).
 
@@ -101,7 +103,15 @@ Real-world signal graphs can get a heck of a lot more complex, but `ffmpeg-pytho
 
 Python 3.10 or newer is required.
 
-Until the first release is on PyPI, install the continuation straight from GitHub:
+Install the continuation from PyPI:
+
+```bash
+pip install ffmpeg-python-ng
+```
+
+The package is called `ffmpeg-python-ng`, but the module is still `ffmpeg`, so your imports stay `import ffmpeg`.
+
+To get the latest development version, install straight from GitHub:
 
 ```bash
 pip install git+https://github.com/marco8154/ffmpeg-python.git
@@ -113,19 +123,13 @@ git clone https://github.com/marco8154/ffmpeg-python.git
 pip install -e ./ffmpeg-python
 ```
 
-From release 0.3.0 on, it will be available from PyPI:
-
-```bash
-pip install ffmpeg-python-ng
-```
-
 ### Switching from the original `ffmpeg-python`
 
 Both packages install the same module `ffmpeg`, so they must not be installed side by side. Remove the original first; your code does not change:
 
 ```bash
 pip uninstall ffmpeg-python
-pip install git+https://github.com/marco8154/ffmpeg-python.git
+pip install ffmpeg-python-ng
 ```
 
 The only intended difference is that Python 2 and Python versions before 3.10 are no longer supported.
