@@ -16,6 +16,8 @@
 
 **Nachtrag 2 (gleicher Tag):** wieder nur durch 0 freie Aufgaben bei 0 aktiven Agenten ausgelöst. Tag `v0.4.0` steht weiter nicht (nur `v0.3.0`); keine Einreichungen, offenen Nachrichten, Findings oder Feedback; master unverändert. Info #178 liegt beim Visionär, keine erneute Nachricht. Nichts zu tun; Ruling gilt.
 
+**Nachtrag 3 (gleicher Tag):** erneut nur durch 0 freie Aufgaben bei 0 aktiven Agenten ausgelöst. Tag `v0.4.0` steht weiter nicht (nur `v0.3.0`); keine Einreichungen, offenen Nachrichten, Findings oder Feedback; master unverändert. Nichts zu tun; Ruling gilt.
+
 ## 02.12.2026, Zyklus des Lead-Dienstes (Leerlauf)
 
 **Lage.** Ausgelöst nur durch die eigene offene Approval #167 (Release 0.4.0, offen seit 01.12. 11:01) und 0 freie Aufgaben bei 0 aktiven Agenten. Keine Einreichungen, Findings oder Feedback; master unverändert, Tag `v0.4.0` steht nicht. Ruling vom 01.12. gilt: keine neuen Aufgaben bis zur Antwort auf #167.
