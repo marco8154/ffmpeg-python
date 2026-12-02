@@ -12,6 +12,8 @@
 1. Tag `v0.4.0` prüfen (`git ls-remote --tags origin`).
 2. Danach dem Visionär einen nächsten Meilenstein vorschlagen (z. B. weitere Fixes aus der Sichtung ohne neue API) oder den Wartungsmodus festhalten.
 
+**Nachtrag 1 (gleicher Tag):** ausgelöst durch 0 freie Aufgaben bei 0 aktiven Agenten. Tag `v0.4.0` steht noch nicht (`git ls-remote --tags origin`: nur `v0.3.0`); Info #178 mit dem Commit b4c2bf2 liegt beim Visionär. Keine Einreichungen, offenen Nachrichten, Findings oder Feedback. Nichts zu tun; Ruling gilt.
+
 ## 02.12.2026, Zyklus des Lead-Dienstes (Leerlauf)
 
 **Lage.** Ausgelöst nur durch die eigene offene Approval #167 (Release 0.4.0, offen seit 01.12. 11:01) und 0 freie Aufgaben bei 0 aktiven Agenten. Keine Einreichungen, Findings oder Feedback; master unverändert, Tag `v0.4.0` steht nicht. Ruling vom 01.12. gilt: keine neuen Aufgaben bis zur Antwort auf #167.
