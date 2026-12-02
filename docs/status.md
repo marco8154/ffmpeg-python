@@ -1,5 +1,17 @@
 # Status
 
+## 02.12.2026, Zyklus des Lead-Dienstes (Approval #167 erteilt, CHANGELOG 0.4.0)
+
+**Lage.** Der Visionär hat #167 am 02.12. um 13:00 freigegeben und bestätigt: 0.3.0 ist seit 01.12. auf PyPI (Wheel und Sdist). Die Leerlauf-Zyklen davor haben die Antwort übersehen, weil `inbox` mit `only_open` beantwortete Approvals nicht mehr zeigt. Ich habe im CHANGELOG `[Unreleased]` → `## [0.4.0] - 2026-12-02` gemacht, ein leeres `[Unreleased]` darüber gelassen und die Links ergänzt (171 passed). Version in `pyproject.toml` (0.4.0) und `doc/src/conf.py` (0.4) stimmen. Keine Einreichungen, Findings oder Feedback; 0 freie Aufgaben bei 0 aktiven Agenten.
+
+**Offen beim Visionär.** Tag `v0.4.0` auf den CHANGELOG-Commit setzen (Commit per Info-Nachricht genannt), Deployment `pypi` freigeben. Hinweis von ihm: Es ist der erste Release-Lauf mit checkout v7, setup-python v7, upload-artifact v7, download-artifact v8. Danach Nutzer in #807/#877 informieren (E13).
+
+**Ruling:** Keine neuen Aufgaben; der übrige Bestand (#707, #764, #775, #780) ist neue API (Nicht-Ziel laut Brief). Nächster Meilenstein erst nach Rücksprache mit dem Visionär. Wenn falsch: ein Zyklus Verzug, bei 0 aktiven Agenten ohne Folgen.
+
+**Nächste Schritte.**
+1. Tag `v0.4.0` prüfen (`git ls-remote --tags origin`).
+2. Danach dem Visionär einen nächsten Meilenstein vorschlagen (z. B. weitere Fixes aus der Sichtung ohne neue API) oder den Wartungsmodus festhalten.
+
 ## 02.12.2026, Zyklus des Lead-Dienstes (Leerlauf)
 
 **Lage.** Ausgelöst nur durch die eigene offene Approval #167 (Release 0.4.0, offen seit 01.12. 11:01) und 0 freie Aufgaben bei 0 aktiven Agenten. Keine Einreichungen, Findings oder Feedback; master unverändert, Tag `v0.4.0` steht nicht. Ruling vom 01.12. gilt: keine neuen Aufgaben bis zur Antwort auf #167.

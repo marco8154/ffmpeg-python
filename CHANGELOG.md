@@ -5,6 +5,8 @@ The format follows Keep a Changelog, and the project uses Semantic Versioning.
 
 ## [Unreleased]
 
+## [0.4.0] - 2026-12-02
+
 ### Breaking changes
 
 - Positional filter arguments are escaped once, like keyword arguments
@@ -74,6 +76,7 @@ First release of the continuation ffmpeg-python-ng. It keeps the `import ffmpeg`
 
 Last release of the original ffmpeg-python by Karl Kroening; see its repository.
 
-[Unreleased]: https://github.com/marco8154/ffmpeg-python/compare/v0.3.0...HEAD
+[Unreleased]: https://github.com/marco8154/ffmpeg-python/compare/v0.4.0...HEAD
+[0.4.0]: https://github.com/marco8154/ffmpeg-python/releases/tag/v0.4.0
 [0.3.0]: https://github.com/marco8154/ffmpeg-python/releases/tag/v0.3.0
 [0.2.0]: https://github.com/kkroening/ffmpeg-python/releases/tag/0.2.0
