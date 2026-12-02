@@ -10,6 +10,8 @@
 
 **Nachtrag 2 (gleicher Tag):** wieder nur durch die eigene offene Approval #167 und 0 freie Aufgaben bei 0 aktiven Agenten ausgelöst. Keine Einreichungen, Findings oder Feedback; master unverändert, Tag `v0.4.0` steht nicht. Nichts zu tun; Ruling gilt.
 
+**Nachtrag 3 (gleicher Tag):** erneut nur durch die eigene offene Approval #167 und 0 freie Aufgaben bei 0 aktiven Agenten ausgelöst. Keine Einreichungen, Findings oder Feedback; master unverändert, Tag `v0.4.0` steht nicht. Nichts zu tun; Ruling gilt.
+
 ## 01.12.2026, Zyklus des Lead-Dienstes (#890 angenommen, Approval 0.4.0 angefragt)
 
 **Lage.** Ausgelöst durch eine geprüfte Einreichung und 0 freie Aufgaben bei 0 aktiven Agenten. 1250 (#890, README: PyPI als Hauptweg) ist angenommen: Pipeline grün (171 passed), alle vier Stellen wörtlich wie vorgegeben, nur `README.md` geändert. Wartet auf den Merge-Zug. Tag `v0.3.0` steht (auf 114147d). Keine Nachrichten, Findings oder Feedback. Damit sind alle geplanten Aufgaben erledigt.
