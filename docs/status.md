@@ -1,5 +1,11 @@
 # Status
 
+## 02.12.2026, Zyklus des Lead-Dienstes (Leerlauf)
+
+**Lage.** Ausgelöst nur durch die eigene offene Approval #167 (Release 0.4.0, offen seit 01.12. 11:01) und 0 freie Aufgaben bei 0 aktiven Agenten. Keine Einreichungen, Findings oder Feedback; master unverändert, Tag `v0.4.0` steht nicht. Ruling vom 01.12. gilt: keine neuen Aufgaben bis zur Antwort auf #167.
+
+**Nächste Schritte.** Unverändert: nach „ja“ zu #167 CHANGELOG `[Unreleased]` → `[0.4.0] - <Datum>`, pushen, dem Visionär den Commit für den Tag nennen.
+
 ## 01.12.2026, Zyklus des Lead-Dienstes (#890 angenommen, Approval 0.4.0 angefragt)
 
 **Lage.** Ausgelöst durch eine geprüfte Einreichung und 0 freie Aufgaben bei 0 aktiven Agenten. 1250 (#890, README: PyPI als Hauptweg) ist angenommen: Pipeline grün (171 passed), alle vier Stellen wörtlich wie vorgegeben, nur `README.md` geändert. Wartet auf den Merge-Zug. Tag `v0.3.0` steht (auf 114147d). Keine Nachrichten, Findings oder Feedback. Damit sind alle geplanten Aufgaben erledigt.
