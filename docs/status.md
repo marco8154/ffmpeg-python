@@ -12,6 +12,8 @@
 1. Tag `v0.4.0` prüfen; danach in #807/#877 informieren lassen (E13, Visionär).
 2. Antwort auf #180: bei „ja“ den Wartungsmodus in `docs/plan.md` festhalten, sonst 0.5.0 planen (Brief-Änderung mit dem Visionär).
 
+**Nachtrag 1 (gleicher Tag):** ausgelöst durch die eigene offene Frage #180 und 0 freie Aufgaben bei 0 aktiven Agenten. #180 ist unbeantwortet, Tag `v0.4.0` steht weiter nicht (nur `v0.3.0`); keine Einreichungen, Findings oder Feedback. Nichts zu tun; Ruling gilt.
+
 ## 02.12.2026, Zyklus des Lead-Dienstes (Approval #167 erteilt, CHANGELOG 0.4.0)
 
 **Lage.** Der Visionär hat #167 am 02.12. um 13:00 freigegeben und bestätigt: 0.3.0 ist seit 01.12. auf PyPI (Wheel und Sdist). Die Leerlauf-Zyklen davor haben die Antwort übersehen, weil `inbox` mit `only_open` beantwortete Approvals nicht mehr zeigt. Ich habe im CHANGELOG `[Unreleased]` → `## [0.4.0] - 2026-12-02` gemacht, ein leeres `[Unreleased]` darüber gelassen und die Links ergänzt (171 passed). Version in `pyproject.toml` (0.4.0) und `doc/src/conf.py` (0.4) stimmen. Keine Einreichungen, Findings oder Feedback; 0 freie Aufgaben bei 0 aktiven Agenten.
