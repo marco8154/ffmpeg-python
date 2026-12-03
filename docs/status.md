@@ -1,5 +1,17 @@
 # Status
 
+## 03.12.2026, Zyklus des Lead-Dienstes (Rest der Sichtung geprüft, Frage #180)
+
+**Lage.** Ausgelöst durch 0 freie Aufgaben bei 0 aktiven Agenten. Tag `v0.4.0` steht weiter nicht (`git ls-remote --tags origin`: nur `v0.3.0`); Info #178 liegt beim Visionär. Keine Einreichungen, offenen Nachrichten, Findings oder Feedback.
+
+**Getan.** Die Einstufungen in `docs/inherited-issues/` mit Plan und Code abgeglichen: Alle Fehler, die sich ohne neue API beheben lassen, sind erledigt oder in 0.4.0. Den letzten offenen Fall, Issue #207 (ein Frame zu viel in `examples/tensorflow_stream.py`), habe ich mit ffmpeg 7.1 nachgestellt (gleiche Pipe ohne `vsync`, 60 Frames rein, 60 raus). Er tritt nicht mehr auf, also keine Aufgabe. Frage #180 an den Visionär: nach 0.4.0 Wartungsmodus (Empfehlung) oder Meilenstein 0.5.0 mit kleinen additiven Punkten (#373, #780, #707).
+
+**Ruling:** Keine neuen Aufgaben bis zur Antwort auf #180. Wenn falsch: ein Zyklus Verzug, bei 0 aktiven Agenten ohne Folgen.
+
+**Nächste Schritte.**
+1. Tag `v0.4.0` prüfen; danach in #807/#877 informieren lassen (E13, Visionär).
+2. Antwort auf #180: bei „ja“ den Wartungsmodus in `docs/plan.md` festhalten, sonst 0.5.0 planen (Brief-Änderung mit dem Visionär).
+
 ## 02.12.2026, Zyklus des Lead-Dienstes (Approval #167 erteilt, CHANGELOG 0.4.0)
 
 **Lage.** Der Visionär hat #167 am 02.12. um 13:00 freigegeben und bestätigt: 0.3.0 ist seit 01.12. auf PyPI (Wheel und Sdist). Die Leerlauf-Zyklen davor haben die Antwort übersehen, weil `inbox` mit `only_open` beantwortete Approvals nicht mehr zeigt. Ich habe im CHANGELOG `[Unreleased]` → `## [0.4.0] - 2026-12-02` gemacht, ein leeres `[Unreleased]` darüber gelassen und die Links ergänzt (171 passed). Version in `pyproject.toml` (0.4.0) und `doc/src/conf.py` (0.4) stimmen. Keine Einreichungen, Findings oder Feedback; 0 freie Aufgaben bei 0 aktiven Agenten.
