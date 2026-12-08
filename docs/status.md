@@ -12,7 +12,7 @@
 1. Tag `v0.4.0` prüfen; danach in #807/#877 informieren lassen (E13, Visionär).
 2. Antwort auf #180: bei „ja“ den Wartungsmodus in `docs/plan.md` festhalten, sonst 0.5.0 planen (Brief-Änderung mit dem Visionär).
 
-**Nachtrag 1–70 (03.–08.12.):** ausgelöst durch die eigene offene Frage #180 und 0 freie Aufgaben bei 0 aktiven Agenten. #180 ist unbeantwortet, Tag `v0.4.0` steht weiter nicht (nur `v0.3.0`); keine Einreichungen, Findings oder Feedback. Nichts zu tun; Ruling gilt.
+**Nachtrag 1–71 (03.–08.12.):** ausgelöst durch die eigene offene Frage #180 und 0 freie Aufgaben bei 0 aktiven Agenten. #180 ist unbeantwortet, Tag `v0.4.0` steht weiter nicht (nur `v0.3.0`); keine Einreichungen, Findings oder Feedback. Nichts zu tun; Ruling gilt.
 
 ## 02.12.2026, Zyklus des Lead-Dienstes (Approval #167 erteilt, CHANGELOG 0.4.0)
 
