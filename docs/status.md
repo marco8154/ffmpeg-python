@@ -1,5 +1,17 @@
 # Status
 
+## 09.12.2026, Zyklus des Lead-Dienstes (#180 beantwortet: Wartungsmodus, 0.4.0 veröffentlicht)
+
+**Lage.** Der Visionär hat #180 am 09.12. um 09:08 beantwortet: Wartungsmodus nach 0.4.0. Tag `v0.4.0` steht auf b4c2bf2, das Deployment `pypi` ist freigegeben (lokaler Build und `twine check` bestanden). Keine Einreichungen, offenen Nachrichten, Findings oder Feedback; 0 freie Aufgaben bei 0 aktiven Agenten ist im Wartungsmodus der Normalzustand.
+
+**Getan.** Wartungsmodus in `docs/plan.md` festgehalten: neue Aufgaben nur für neue Fehlerberichte, Regressionen und neue Python-Versionen; neue API (#707, #764/#502, #775/#320, #780, #373, #308) nur auf Nachfrage von Nutzern und je Punkt mit Zustimmung des Visionärs. Meilenstein 0.4.0 als erledigt markiert.
+
+**Ruling:** Leerer Bestand ist gewollt; keine Aufgaben auf Vorrat. Wenn falsch: neue Meldungen warten einen Zyklus, ohne Folgen.
+
+**Offen beim Visionär.** E13 (Nutzer in #807/#877 im Original informieren), E15 (Antrag nach PEP 541, frühestens 17.12.2026).
+
+**Nächste Schritte.** Je Zyklus `pending_submissions`, `inbox` (auch ohne `only_open`), `findings`, `preview_feedback` prüfen; neue Fehlerberichte als Stufe-A/B-Aufgaben mit Regressionstest schneiden.
+
 ## 03.12.2026, Zyklus des Lead-Dienstes (Rest der Sichtung geprüft, Frage #180)
 
 **Lage.** Ausgelöst durch 0 freie Aufgaben bei 0 aktiven Agenten. Tag `v0.4.0` steht weiter nicht (`git ls-remote --tags origin`: nur `v0.3.0`); Info #178 liegt beim Visionär. Keine Einreichungen, offenen Nachrichten, Findings oder Feedback.

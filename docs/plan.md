@@ -1,6 +1,6 @@
 # Plan
 
-Stand: 24.11.2026. Schätzung für Meilenstein 1 auf swarvex: 17 Aufgaben (E9 in sechs Blöcken).
+Stand: 09.12.2026. 0.4.0 ist veröffentlicht; das Projekt ist im **Wartungsmodus** (Abschnitt unten).
 
 ## Globale Vorgaben (binden jede Aufgabe)
 
@@ -33,7 +33,7 @@ Liste nach `templates/continuation.md` (W-1 bis W-12).
 | E14 | Issue-Vorlage für Fehlerberichte (`.github/ISSUE_TEMPLATE/`) | Lead | D | F0 | erledigt: Aufgabe #556 am 19.11.2026; wirkt, sobald Issues auf dem Repo eingeschaltet sind |
 | E11 | Release-Workflow mit PyPI Trusted Publishing | Lead | D | E5 | erledigt: `release.yml` auf master und `release/0.3` (32bf75e), Environment `pypi` und Pending Publisher vom Visionär angelegt (#122, 30.11.) |
 | E12 | W-11: Release 0.3.0 | Visionär gibt frei | – | alle | #122 freigegeben (30.11., direkt PyPI). CHANGELOG `[0.3.0] - 2026-11-30` auf `release/0.3` (114147d) und master; Tag `v0.3.0` auf 114147d steht (01.12.2026); PyPI-Upload hängt an der Freigabe des Deployments im Environment `pypi` durch den Visionär |
-| E13 | W-12: Nutzern Bescheid geben (#807, #877 im Original) | Visionär | – | E12 | geplant |
+| E13 | W-12: Nutzern Bescheid geben (#807, #877 im Original) | Visionär | – | E12 | offen beim Visionär (0.4.0 veröffentlicht, 09.12.2026) |
 | E15 | Antrag nach PEP 541 auf den PyPI-Namen `ffmpeg-python` (Issue an `pypi/support`), frühestens 17.12.2026 und erst nach dem Release (Entscheidung 0003) | Visionär | – | E12 | geplant |
 
 W-6 (alte Tests laufen) ist mit F0 erfüllt: 70 Tests grün in der Umgebung. W-7 (Abhängigkeiten geprüft) braucht keine eigene Aufgabe: Die einzige Laufzeitabhängigkeit ist `future`, und E1 mit E5 entfernt sie.
@@ -107,11 +107,21 @@ Ziel: Fixes, die die Argumentliste oder das Prozessverhalten für bestehenden Co
 | #734 (angenommen, 1113) | stdin auf DEVNULL statt geerbt (außer `pipe_stdin` oder Eingang `pipe:`/`pipe:0`/`-`); `test__run_async` `expected_stdin` angepasst | Issues #108, #116, #782, PR #783 | `ffmpeg/_run.py`, `ffmpeg/_probe.py`, `ffmpeg/tests/test_ffmpeg.py`, `ffmpeg/tests/test_stdin_devnull.py` | #731, #732 |
 | #735 (angenommen, 1115) | CHANGELOG „Breaking changes“ (Texte wörtlich in der Aufgabe) | – | `CHANGELOG.md` | #730–#734 |
 
-Release-Vorbereitung (Lead, 01.12.): Version auf master in `pyproject.toml` und `doc/src/conf.py` auf 0.4.0. Offen: CHANGELOG-Datum und Approval für das Release 0.4.0.
+Release-Vorbereitung (Lead, 01.12.): Version auf master in `pyproject.toml` und `doc/src/conf.py` auf 0.4.0. Approval #167 am 02.12. erteilt, CHANGELOG `[0.4.0] - 2026-12-02` (b4c2bf2). Tag `v0.4.0` auf b4c2bf2 und Deployment `pypi` freigegeben durch den Visionär (Antwort auf #180, 09.12.2026). Meilenstein erledigt.
 
 Prototyp am 28.11. geprüft: Fix für #745 plus Zähler im `InputNode` lassen alle Tests außer `test_fluent_equality` (Zeile 43) grün; die Erwartungswerte in #730/#731 stammen aus diesem Lauf.
 
 Später, mit Visionär (neue API): #707, #764, #775, #780.
+
+## Wartungsmodus (ab 0.4.0, Frage #180, vom Visionär am 09.12.2026 entschieden)
+
+Kein weiterer Meilenstein geplant. Neue Aufgaben entstehen nur aus:
+
+1. neuen Fehlerberichten (Issues auf `marco8154/ffmpeg-python`, Findings, Feedback), je mit rotem Regressionstest,
+2. Regressionen,
+3. neuen Python-Versionen (Klassifizierer, CI-Matrix über den Visionär, Fixes für Veraltetes).
+
+Neue API (#707, #764/#502, #775/#320, #780, #373, #308) nur, wenn Nutzer nach dem Release danach fragen, und je Punkt mit Zustimmung des Visionärs. Offen beim Visionär: E13 (Nutzer in #807/#877 informieren), E15 (PEP 541 ab 17.12.2026).
 
 ## Grundausstattung
 
