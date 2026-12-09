@@ -12,6 +12,8 @@
 
 **Nächste Schritte.** Je Zyklus `pending_submissions`, `inbox` (auch ohne `only_open`), `findings`, `preview_feedback` prüfen; neue Fehlerberichte als Stufe-A/B-Aufgaben mit Regressionstest schneiden.
 
+**Nachtrag 1 (gleicher Tag):** ausgelöst durch 0 freie Aufgaben bei 0 aktiven Agenten. Tag `v0.4.0` steht auf b4c2bf2; keine Einreichungen, offenen Nachrichten, Findings oder Feedback. Wartungsmodus, nichts zu tun; Ruling gilt.
+
 ## 03.12.2026, Zyklus des Lead-Dienstes (Rest der Sichtung geprüft, Frage #180)
 
 **Lage.** Ausgelöst durch 0 freie Aufgaben bei 0 aktiven Agenten. Tag `v0.4.0` steht weiter nicht (`git ls-remote --tags origin`: nur `v0.3.0`); Info #178 liegt beim Visionär. Keine Einreichungen, offenen Nachrichten, Findings oder Feedback.
