@@ -12,7 +12,7 @@
 
 **Nächste Schritte.** Je Zyklus `pending_submissions`, `inbox` (auch ohne `only_open`), `findings`, `preview_feedback` prüfen; neue Fehlerberichte als Stufe-A/B-Aufgaben mit Regressionstest schneiden.
 
-**Nachtrag 1–2 (gleicher Tag):** ausgelöst durch 0 freie Aufgaben bei 0 aktiven Agenten. Tag `v0.4.0` steht auf b4c2bf2; keine Einreichungen, offenen Nachrichten, Findings oder Feedback. Wartungsmodus, nichts zu tun; Ruling gilt.
+**Nachtrag 1–3 (gleicher Tag):** ausgelöst durch 0 freie Aufgaben bei 0 aktiven Agenten. Tag `v0.4.0` steht auf b4c2bf2; keine Einreichungen, offenen Nachrichten, Findings oder Feedback. Wartungsmodus, nichts zu tun; Ruling gilt.
 
 ## 03.12.2026, Zyklus des Lead-Dienstes (Rest der Sichtung geprüft, Frage #180)
 
