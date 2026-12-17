@@ -12,7 +12,7 @@
 
 **Nächste Schritte.** Je Zyklus `pending_submissions`, `inbox` (auch ohne `only_open`), `findings`, `preview_feedback` prüfen; neue Fehlerberichte als Stufe-A/B-Aufgaben mit Regressionstest schneiden.
 
-**Nachtrag 1–39 (09.–13.12.):** ausgelöst durch 0 freie Aufgaben bei 0 aktiven Agenten. Plattform-Infos #233 und #235 an den Visionär (Lead-Dienst zeitweise nicht erreichbar) gelesen, nichts zu tun. Tag `v0.4.0` steht auf b4c2bf2; keine Einreichungen, offenen Nachrichten, Findings oder Feedback. Wartungsmodus, nichts zu tun; Ruling gilt.
+**Nachtrag 1–40 (09.–17.12.):** ausgelöst durch 0 freie Aufgaben bei 0 aktiven Agenten. Plattform-Infos #233, #235 und #238 an den Visionär (Lead-Dienst zeitweise nicht erreichbar) gelesen, nichts zu tun. Tag `v0.4.0` steht auf b4c2bf2; keine Einreichungen, offenen Nachrichten, Findings oder Feedback. Wartungsmodus, nichts zu tun; Ruling gilt. 17.12.: E15 wird heute fällig; Info #242 an den Visionär (Antrag nach PEP 541 liegt bei ihm).
 
 ## 03.12.2026, Zyklus des Lead-Dienstes (Rest der Sichtung geprüft, Frage #180)
 
