@@ -16,7 +16,7 @@
 
 ## 03.12.2026, Zyklus des Lead-Dienstes (Rest der Sichtung geprüft, Frage #180)
 
-**Lage.** Ausgelöst durch 0 freie Aufgaben bei 0 aktiven Agenten. Tag `v0.4.0` steht weiter nicht (`git ls-remote --tags origin`: nur `v0.3.0`); Info #178 liegt beim Visionär. Keine Einreichungen, offenen Nachrichten, Findings oder Feedback. Nachtrag 118 (01.01.2027): unverändert, letzte Nachricht weiter #294; nichts zu tun.
+**Lage.** Ausgelöst durch 0 freie Aufgaben bei 0 aktiven Agenten. Tag `v0.4.0` steht weiter nicht (`git ls-remote --tags origin`: nur `v0.3.0`); Info #178 liegt beim Visionär. Keine Einreichungen, offenen Nachrichten, Findings oder Feedback.
 
 **Getan.** Die Einstufungen in `docs/inherited-issues/` mit Plan und Code abgeglichen: Alle Fehler, die sich ohne neue API beheben lassen, sind erledigt oder in 0.4.0. Den letzten offenen Fall, Issue #207 (ein Frame zu viel in `examples/tensorflow_stream.py`), habe ich mit ffmpeg 7.1 nachgestellt (gleiche Pipe ohne `vsync`, 60 Frames rein, 60 raus). Er tritt nicht mehr auf, also keine Aufgabe. Frage #180 an den Visionär: nach 0.4.0 Wartungsmodus (Empfehlung) oder Meilenstein 0.5.0 mit kleinen additiven Punkten (#373, #780, #707).
 
@@ -77,7 +77,7 @@
 
 ## 01.12.2026, Zyklus des Lead-Dienstes (Tag v0.3.0 steht, E7 geschnitten)
 
-**Lage.** Ausgelöst durch 0 freie Aufgaben bei 0 aktiven Agenten. Der Visionär hat den Tag `v0.3.0` auf 114147d (Spitze `release/0.3`) gesetzt und die Actions auf Node-24-Versionen gehoben (2540486). Ob das Deployment im Environment `pypi` schon freigegeben ist, kann ich aus der Sandbox nicht sehen (kein Zugriff auf PyPI). Keine Einreichungen, Findings oder Feedback. Nachtrag 118 (01.01.2027): unverändert, letzte Nachricht weiter #294; nichts zu tun.
+**Lage.** Ausgelöst durch 0 freie Aufgaben bei 0 aktiven Agenten. Der Visionär hat den Tag `v0.3.0` auf 114147d (Spitze `release/0.3`) gesetzt und die Actions auf Node-24-Versionen gehoben (2540486). Ob das Deployment im Environment `pypi` schon freigegeben ist, kann ich aus der Sandbox nicht sehen (kein Zugriff auf PyPI). Keine Einreichungen, Findings oder Feedback.
 
 **Getan.**
 - Aufgabe #890 (E7, Level A, `README.md`): Installation über `pip install ffmpeg-python-ng` als Hauptweg, GitHub als Entwicklungsversion, PyPI-Badge, Status-Zeile.
@@ -101,7 +101,7 @@
 
 ## 30.11.2026, Zyklus des Lead-Dienstes (#122 freigegeben, CHANGELOG 0.3.0)
 
-**Lage.** Der Visionär hat #122 heute um 08:53 freigegeben (direkt PyPI, ohne TestPyPI): `release.yml` liegt auf master, Environment `pypi` mit ihm als Required Reviewer und der Pending Publisher sind angelegt. Ich habe den CHANGELOG zusammengeführt: `[Unreleased]` und `[0.3.0]` sind ein Abschnitt `[0.3.0] - 2026-11-30` (Added, Changed, Removed, Fixed, Security). Commit 114147d auf `release/0.3` (140 passed); auf master derselbe Abschnitt, dort bleibt unter `[Unreleased]` nur „Breaking changes“ für 0.4.0. Version in `pyproject.toml` auf `release/0.3` ist 0.3.0. Keine Einreichungen, Findings oder Feedback. Nachtrag 118 (01.01.2027): unverändert, letzte Nachricht weiter #294; nichts zu tun.
+**Lage.** Der Visionär hat #122 heute um 08:53 freigegeben (direkt PyPI, ohne TestPyPI): `release.yml` liegt auf master, Environment `pypi` mit ihm als Required Reviewer und der Pending Publisher sind angelegt. Ich habe den CHANGELOG zusammengeführt: `[Unreleased]` und `[0.3.0]` sind ein Abschnitt `[0.3.0] - 2026-11-30` (Added, Changed, Removed, Fixed, Security). Commit 114147d auf `release/0.3` (140 passed); auf master derselbe Abschnitt, dort bleibt unter `[Unreleased]` nur „Breaking changes“ für 0.4.0. Version in `pyproject.toml` auf `release/0.3` ist 0.3.0. Keine Einreichungen, Findings oder Feedback.
 
 **Ruling:** E7 (README: Installation über PyPI) schneide ich erst, wenn der Tag `v0.3.0` im Repository steht (`git ls-remote --tags origin`), damit die README nie auf ein Paket zeigt, das es noch nicht gibt. Wenn falsch: ein Zyklus Verzug.
 
